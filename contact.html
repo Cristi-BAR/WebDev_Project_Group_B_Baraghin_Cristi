@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <title>Powder Chase | Contact</title>
     <link rel="stylesheet" href="style.css"/>
+    <script src="script.js" defer></script>
 </head>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,9 +28,20 @@
     <main class="container">
         <h1>Contact Us</h1>
         <p>Have a question about snowboarding or Powder Chase Adventures? We would love to hear from you. Get in touch by email or phone.</p>
-
+        <form action="mailto:LucasSnow@powderchase.com" method="post" enctype="text/plain">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" name="phone" required>
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
         <div class="card contact-card">
             <h2>Get in touch</h2>
+            <p><strong>Owner:</strong> Lucas Snow</p>
             <p><strong>Email:</strong> <a href="mailto:LucasSnow@powderchase.com">LucasSnow@powderchase.com</a></p>
             <p>Send us an email with your questions or ideas.</p>
             <p><strong>Phone:</strong> <a href="tel:+353871820809">0871820809</a></p>
